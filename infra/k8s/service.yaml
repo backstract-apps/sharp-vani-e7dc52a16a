@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sharp-vani-e7dc52a16a-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: sharp-vani-e7dc52a16a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
